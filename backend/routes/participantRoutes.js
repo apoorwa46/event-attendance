@@ -14,13 +14,11 @@ router.post('/register', async (req, res) => {
       return res.status(400).json({ error: 'Name and email are required' });
     }
 
-    // Check if email already exists
     const existingParticipant = await Participant.findOne({ email });
     if (existingParticipant) {
       return res.status(400).json({ error: 'Email already registered' });
     }
 
-    // Generate registration ID
     const registrationId = 'REG' + Date.now() + Math.floor(Math.random() * 1000);
 
     // Generate QR code data
@@ -40,7 +38,6 @@ router.post('/register', async (req, res) => {
       }
     });
 
-    // Create new participant
     const participant = new Participant({
       name,
       email,

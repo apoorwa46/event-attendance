@@ -98,7 +98,7 @@ const QRScanner = () => {
     }
   };
 
-  // 🔄 Reset everything
+  // Reset everything
   const resetScanner = () => {
     setResult(null);
     setError("");
@@ -114,7 +114,7 @@ const QRScanner = () => {
           <p>Quickly mark attendance by scanning participant QR codes</p>
         </div>
 
-        {/* ✅ Options (when not scanning or showing result) */}
+        {/* Options (when not scanning or showing result) */}
         {!result && !scanning && (
           <div className="scanner-options">
             <div className="scan-option">
@@ -151,7 +151,7 @@ const QRScanner = () => {
           </div>
         )}
 
-        {/* ⏳ Loading */}
+        {/* Loading */}
         {loading && (
           <div className="loading-state">
             <div className="spinner"></div>
@@ -159,7 +159,7 @@ const QRScanner = () => {
           </div>
         )}
 
-        {/* ❌ Error */}
+        {/*  Error */}
         {error && !result && (
           <div className="error-result">
             <div className="result-icon error-icon">❌</div>
@@ -219,9 +219,9 @@ const QRScanner = () => {
         )}
       </div>
 
-      {/* 🧪 Demo Data */}
+      {/*  Demo Data */}
       <div className="demo-section">
-        <h3>🧪 Try with Sample QR Data</h3>
+        <h3> Try with Sample QR Data</h3>
         <div className="sample-data">
           <code>
             {"{"}"registrationId":"REG123456789","email":"john@example.com","name":"John Doe"{"}"}

@@ -63,13 +63,13 @@ const RegistrationForm = ({ onSuccess }) => {
       <div className="form-card">
         <div className="form-header">
           <h2>📝 Event Registration</h2>
-          <p>Register for the event and get your QR code</p>
+          <p>Register for the event and get your QR code for the event</p>
         </div>
 
         <form onSubmit={handleSubmit} className="registration-form">
           <div className="input-group">
             <label htmlFor="name" className="input-label">
-              👤 Full Name
+              Full Name
             </label>
             <input
               type="text"
@@ -85,7 +85,7 @@ const RegistrationForm = ({ onSuccess }) => {
 
           <div className="input-group">
             <label htmlFor="email" className="input-label">
-              ✉️ Email Address
+              Email Address
             </label>
             <input
               type="email"
